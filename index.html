@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vago Café · Ituzaingó</title>
+  <meta name="description" content="Café de especialidad, pastelería y brunch todo el día en Juncal 150, Ituzaingó. Mirá el menú con precios actualizados.">
+  <meta name="theme-color" content="#bf5a2a">
+  <meta property="og:title" content="Vago Café · Ituzaingó">
+  <meta property="og:description" content="Café de especialidad, pastelería y brunch todo el día. Juncal 150, Ituzaingó.">
+  <meta property="og:image" content="img/mesa.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Vago Café",
+    "image": "img/mesa.jpg",
+    "servesCuisine": ["Café de especialidad", "Pastelería", "Brunch"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Juncal 150",
+      "addressLocality": "Ituzaingó",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "sameAs": ["https://www.instagram.com/vago.cafe/"]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Vago Café, inicio">
+      <img src="img/vago-logo.png" alt="" width="40" height="34">
+      <span>vago</span>
+    </a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#menu">Menú</a>
+      <a href="#para-dos">Para dos</a>
+      <a href="#visitanos">Visitanos</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <p class="hero-kicker">Juncal 150 · Ituzaingó</p>
+        <h1>Vago Café</h1>
+        <p class="hero-lead">Café de especialidad, laminados de masa madre y brunch todo el día. Sin apuro.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#menu">Ver el menú</a>
+          <a class="btn btn-ghost" data-maps href="#">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <div class="sun"></div>
+        <img class="mascot" src="img/vago-logo-crema.png" alt="">
+        <figure class="polaroid p1"><img src="img/rosa.jpg" alt=""></figure>
+        <figure class="polaroid p2"><img src="img/roll.jpg" alt=""></figure>
+        <figure class="polaroid p3"><img src="img/bruce.jpg" alt=""></figure>
+      </div>
+    </section>
+
+    <!-- CINTA -->
+    <div class="ribbon" aria-label="Lo que hay en Vago">
+      <div class="ribbon-track">
+        <span>Café de especialidad</span><span>Laminados con masa madre</span><span>100% manteca</span><span>Opciones sin TACC</span><span>Brunch todo el día</span><span>Burgers los findes</span><span>Menú del día de lunes a viernes</span>
+        <span aria-hidden="true">Café de especialidad</span><span aria-hidden="true">Laminados con masa madre</span><span aria-hidden="true">100% manteca</span><span aria-hidden="true">Opciones sin TACC</span><span aria-hidden="true">Brunch todo el día</span><span aria-hidden="true">Burgers los findes</span><span aria-hidden="true">Menú del día de lunes a viernes</span>
+      </div>
+    </div>
+
+    <!-- DESTACADOS -->
+    <section class="band highlights" id="para-dos">
+      <article class="combo">
+        <img class="combo-img" src="img/mesa.jpg" alt="Mesa con tiramisú, matcha latte, cookie y croissant de pistacho">
+        <div class="combo-body">
+          <p class="tag">Brunch para compartir</p>
+          <h2 id="combo-name">Para dos vagos</h2>
+          <p id="combo-desc"></p>
+          <div class="combo-foot">
+            <strong class="price big" id="combo-price"></strong>
+            <a class="btn btn-wa" data-wa="Hola Vago! Quería reservar una mesa para el brunch Para dos vagos." href="#">Reservar mesa</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="daily" id="menu-del-dia">
+        <p class="tag">Plato + bebida + café o helado</p>
+        <h2>Menú del día</h2>
+        <div class="days" role="tablist" aria-label="Día de la semana" id="days"></div>
+        <ul class="daily-list" id="daily-list"></ul>
+        <p class="daily-note" id="daily-note"></p>
+      </article>
+    </section>
+
+    <!-- MENÚ -->
+    <section class="band menu" id="menu">
+      <div class="menu-head">
+        <h2>Nuestro menú</h2>
+        <label class="search">
+          <span class="sr">Buscar en el menú</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="q" type="search" placeholder="Buscá: pistacho, latte, sin TACC…" autocomplete="off">
+        </label>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Categorías del menú" id="tabs"></div>
+      <div id="menu-body" class="menu-body" aria-live="polite"></div>
+      <p class="menu-updated">Precios en pesos, actualizados a <span id="updated"></span>. Pueden variar en el local.</p>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="band gallery">
+      <div class="gallery-head">
+        <h2>Lo que sale de la cocina</h2>
+        <a class="link-ig" data-ig href="#">Más en @vago.cafe →</a>
+      </div>
+      <div class="grid">
+        <img src="img/latte.jpg" alt="Latte art en vaso" loading="lazy">
+        <img src="img/burger.jpg" alt="Hamburguesa doble con papas rústicas" loading="lazy">
+        <img src="img/cheesecake.jpg" alt="Cheesecake con frutos rojos" loading="lazy">
+        <img src="img/croissant.jpg" alt="Croissant, roll de canela y latte" loading="lazy">
+        <img src="img/capuccino.jpg" alt="Capuccino en taza negra" loading="lazy">
+        <img src="img/bruce.jpg" alt="Porción de torta Bruce con moras" loading="lazy">
+      </div>
+    </section>
+
+    <!-- VISITANOS -->
+    <section class="band visit" id="visitanos">
+      <div class="visit-card">
+        <img class="visit-mascot" src="img/vago-logo.png" alt="" width="160">
+        <h2>Vení a vaguear</h2>
+        <dl class="visit-info">
+          <div><dt>Dirección</dt><dd>Juncal 150, Ituzaingó</dd></div>
+          <div><dt>Horarios</dt><dd id="hours"></dd></div>
+          <div><dt>Hamburguesas</dt><dd>Sábados y domingos</dd></div>
+        </dl>
+        <div class="visit-cta">
+          <a class="btn btn-dark" data-maps href="#">Abrir en Google Maps</a>
+          <a class="btn btn-wa" data-wa="Hola Vago! Quería hacer una consulta." href="#">Escribinos</a>
+        </div>
+        <div class="socials">
+          <a data-ig href="#">Instagram</a>
+          <a data-tiktok href="#">TikTok</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Vago Café · Ituzaingó</p>
+    <p class="credit">Sitio por <a href="https://nicolasacuna.com.ar">Nicolás Acuña</a></p>
+  </footer>
+
+  <a class="wa-float" data-wa="Hola Vago! Quería hacer una consulta." href="#" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
