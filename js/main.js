@@ -3,12 +3,12 @@
    ============================================================ */
 const CONFIG = {
   // WhatsApp en formato internacional, sin + ni espacios. Ej: "5491112345678"
-  whatsapp: "",
+  whatsapp: "5491139446309",
   instagram: "https://www.instagram.com/vago.cafe/",
   tiktok: "https://www.tiktok.com/@vago.cafe",
   maps: "https://www.google.com/maps/search/?api=1&query=Vago+Caf%C3%A9+Juncal+150+Ituzaing%C3%B3",
   // Horarios. Dejalo vacío ("") si todavía no los tenés.
-  hours: ""
+  hours: "Lunes a sábados de 8 a 21 · Domingos de 9 a 21"
 };
 
 {
